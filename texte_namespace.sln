@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "teste_namespace", "texte_namespace\teste_namespace.csproj", "{BF58C925-37C1-43F8-B068-D96705C10BF5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "atividade_Namespace", "atividade_Namespace\atividade_Namespace.csproj", "{568875A5-2194-4144-8DF6-CEE57940F4F4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF58C925-37C1-43F8-B068-D96705C10BF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF58C925-37C1-43F8-B068-D96705C10BF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF58C925-37C1-43F8-B068-D96705C10BF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF58C925-37C1-43F8-B068-D96705C10BF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{568875A5-2194-4144-8DF6-CEE57940F4F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{568875A5-2194-4144-8DF6-CEE57940F4F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{568875A5-2194-4144-8DF6-CEE57940F4F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{568875A5-2194-4144-8DF6-CEE57940F4F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F46B0371-12AA-44CC-91B4-AB1CB2A4587A}
+	EndGlobalSection
+EndGlobal
